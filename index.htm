@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Développeur Frontend</title>
+    <meta name="description" content="Développeur Frontend passionné par la création d'interfaces utilisateur modernes avec React, TypeScript et Tailwind CSS." />
+    <meta name="author" content="Chebbi Ahmed" />
+
+    <meta property="og:title" content="Portfolio | Développeur Frontend" />
+    <meta property="og:description" content="Développeur Frontend passionné par la création d'interfaces utilisateur modernes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <section class="hero-section" id="hero">
+      <!-- Background elements -->
+      <div class="bg-gradient" aria-hidden="true"></div>
+      <div class="bg-blob bg-blob-1" aria-hidden="true"></div>
+      <div class="bg-blob bg-blob-2" aria-hidden="true"></div>
+      
+      <!-- Grid pattern overlay -->
+      <div class="grid-pattern" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <!-- Status badge -->
+          <div class="status-badge animate-fade-up" role="status" aria-live="polite">
+            <span class="status-dot" aria-hidden="true">
+              <span class="status-ping"></span>
+              <span class="status-dot-inner"></span>
+            </span>
+            <span class="status-text">Disponible pour de nouveaux projets</span>
+          </div>
+
+          <!-- Name -->
+          <h1 class="hero-title animate-fade-up animation-delay-200">
+            <span class="text-foreground">Chebbi</span>
+            <span class="text-gradient">Ahmed</span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="hero-subtitle animate-fade-up animation-delay-400">
+            <svg class="icon-code" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m18 16 4-4-4-4"></path>
+              <path d="m6 8-4 4 4 4"></path>
+              <path d="m14.5 4-5 16"></path>
+            </svg>
+            Développeur Frontend
+          </p>
+
+          <!-- Description -->
+          <p class="hero-description animate-fade-up animation-delay-400">
+            Passionné par la création d'interfaces utilisateur modernes et performantes. 
+            Mon objectif : transformer des idées en expériences web mémorables avec 
+            <span class="text-primary">React</span>, 
+            <span class="text-primary">TypeScript</span> et 
+            <span class="text-primary">Tailwind CSS</span>.
+          </p>
+
+          <!-- CTA Button -->
+          <div class="cta-container animate-fade-up animation-delay-600">
+            <button class="cta-button" id="cta-button" aria-label="Voir mes projets">
+              <svg class="icon-sparkles" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                <path d="M5 3v4"></path>
+                <path d="M19 17v4"></path>
+                <path d="M3 5h4"></path>
+                <path d="M17 19h4"></path>
+              </svg>
+              Voir mes projets
+              <svg class="icon-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Tech stack pills -->
+          <div class="tech-stack animate-fade-up animation-delay-600" role="list" aria-label="Technologies maîtrisées">
+            <span class="tech-pill" role="listitem">React</span>
+            <span class="tech-pill" role="listitem">TypeScript</span>
+            <span class="tech-pill" role="listitem">Tailwind CSS</span>
+            <span class="tech-pill" role="listitem">Next.js</span>
+            <span class="tech-pill" role="listitem">Figma</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom gradient fade -->
+      <div class="bottom-gradient" aria-hidden="true"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
